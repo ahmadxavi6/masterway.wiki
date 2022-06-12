@@ -8,7 +8,7 @@
 
 <p dir = 'rtl' align = 'right' > 
 
-<img src="https://i.imgur.com/7B2UIyI.png"> 
+<img src="https://i.imgur.com/LnmXSFd.png"> 
 
 
 
