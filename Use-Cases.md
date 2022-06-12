@@ -2,7 +2,7 @@
 
 <p dir = 'rtl' align = 'right' > 
 
-<img src="https://i.imgur.com/Yd58lHD.png" width="900" height="800"> 
+<img src="https://i.imgur.com/zAkIzvH.png" width="900" height="800"> 
 
 <h2>Use cases for mobile</h2>
 
